@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**19** solved · 14 problems · 3 labs · 0 math · 2 intuition
+**20** solved · 14 problems · 3 labs · 0 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Don’t peek](https://www.deep-ml.com/intuition/dont-peek) | easy | 2026-12-01 | [solution](intuition/dont-peek-don-t-peek) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-01 | [solution](intuition/how-confused-how-confused-is-the-model) |
+| [The greedy trap](https://www.deep-ml.com/intuition/greedy-trap) | easy | 2026-12-01 | [solution](intuition/greedy-trap-the-greedy-trap) |
 
 ---
 
